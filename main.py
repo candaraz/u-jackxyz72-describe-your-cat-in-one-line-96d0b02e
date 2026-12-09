@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "Sinta, black except three white toes, nudged my blue mug to the "
-    "table's edge eleven times, checking I watched; on the twelfth, "
-    "when I blinked, she pushed it off."
+    "For 26 mornings, the torn-eared grey porch cat has left one leaf "
+    "on the third step and refused breakfast until I picked it up, "
+    "inspected it, and set it back exactly where he put it."
 )
 
 
